@@ -4,7 +4,7 @@ How much of its output should a renewable producer sell forward when its product
 
 This project extends the classical theory of the competitive firm under uncertainty (Sandmo, 1971; Holthausen, 1979) to **stochastic output**. It then tests the key assumption, a negative price–quantity correlation, on Spanish power-market data from 2023 to 2026.
 
-MSc in Economic Research (UNED), course *Risk and Uncertainty*. The full report (in Spanish) is in [`docs/report_es.pdf`](docs/report_es.pdf).
+MSc in Economic Research (UNED), course *Risk and Uncertainty*. Full report: [English](docs/report_en.pdf) · [Spanish, original](docs/report_es.pdf).
 
 ## Theory
 
@@ -47,7 +47,7 @@ python analysis.py   # pulls wind generation from the REE API and computes corre
 ```
 src/        download.py, join.py, analysis.py
 results/    figures used in the report
-docs/       full report (Spanish)
+docs/       full report in English (report_en.pdf) and the original in Spanish (report_es.pdf)
 ```
 
 Raw OMIE files are not included (about 200 MB); `download.py` regenerates them. Code comments are in Spanish, as submitted for the course.
